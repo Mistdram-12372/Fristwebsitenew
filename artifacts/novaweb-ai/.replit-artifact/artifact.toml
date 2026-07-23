@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "NovaWeb AI"
+version = "1.0.0"
+id = "artifacts/novaweb-ai"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19159
+
+[services.development]
+run = "pnpm --filter @workspace/novaweb-ai run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/novaweb-ai", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/novaweb-ai/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19159"
+BASE_PATH = "/"

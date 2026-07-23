@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- SEO Meta Tags -->
+  <title>NovaWeb AI | Premium AI-Powered Web Development Agency</title>
+  <meta name="description" content="NovaWeb AI builds stunning, high-converting websites using cutting-edge AI technology. From business sites to e-commerce, we deliver results that matter.">
+  <meta name="keywords" content="AI web development, web design agency, SaaS websites, e-commerce development, UI/UX design, chatbot development, SEO services">
+  <meta name="author" content="NovaWeb AI">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://novaweb-ai.com/">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://novaweb-ai.com/">
+  <meta property="og:title" content="NovaWeb AI | Premium AI-Powered Web Development Agency">
+  <meta property="og:description" content="Build stunning, high-converting websites with NovaWeb AI. We combine human creativity with artificial intelligence.">
+  <meta property="og:image" content="https://novaweb-ai.com/assets/images/og-image.jpg">
+  <meta property="og:site_name" content="NovaWeb AI">
+  
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@novawebai">
+  <meta name="twitter:creator" content="@novawebai">
+  <meta name="twitter:title" content="NovaWeb AI | Premium AI-Powered Web Development Agency">
+  <meta name="twitter:description" content="Build stunning, high-converting websites with NovaWeb AI.">
+  <meta name="twitter:image" content="https://novaweb-ai.com/assets/images/og-image.jpg">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "NovaWeb AI",
+    "url": "https://novaweb-ai.com",
+    "logo": "https://novaweb-ai.com/assets/icons/logo.svg",
+    "description": "Premium AI-powered web development agency specializing in business websites, e-commerce, UI/UX design, and automation.",
+    "foundingDate": "2023",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Innovation Drive",
+      "addressLocality": "San Francisco",
+      "addressRegion": "CA",
+      "postalCode": "94105",
+      "addressCountry": "US"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+1-555-123-4567",
+      "contactType": "sales",
+      "email": "hello@novaweb-ai.com"
+    },
+    "sameAs": [
+      "https://twitter.com/novawebai",
+      "https://linkedin.com/company/novaweb-ai",
+      "https://github.com/novaweb-ai"
+    ]
+  }
+  </script>
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "NovaWeb AI",
+    "url": "https://novaweb-ai.com",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://novaweb-ai.com/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" role="status" aria-label="Loading">
+    <div class="preloader__content">
+      <div class="preloader__logo" aria-hidden="true">
+        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+          <path d="M24 4L4 14v20l20 10 20-10V14L24 4z" fill="url(#preloader-gradient)"/>
+          <defs>
+            <linearGradient id="preloader-gradient" x1="4" y1="4" x2="44" y2="44">
+              <stop offset="0%" stop-color="#6366f1"/>
+              <stop offset="100%" stop-color="#a855f7"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="preloader__text">NovaWeb AI</div>
+      <div class="preloader__bar" aria-hidden="true">
+        <div class="preloader__progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" role="progressbar" aria-label="Scroll progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <div class="scroll-progress__bar"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+      <div class="nav__container">
+        <a href="index.html" class="nav__logo" aria-label="NovaWeb AI Home">
+          <svg width="36" height="36" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 4L4 14v20l20 10 20-10V14L24 4z" fill="url(#logo-gradient)"/>
+            <defs>
+              <linearGradient id="logo-gradient" x1="4" y1="4" x2="44" y2="44">
+                <stop offset="0%" stop-color="#6366f1"/>
+                <stop offset="100%" stop-color="#a855f7"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="nav__brand">NovaWeb<span class="nav__brand-accent"> AI</span></span>
+        </a>
+        
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+          <span class="nav__toggle-bar" aria-hidden="true"></span>
+          <span class="nav__toggle-bar" aria-hidden="true"></span>
+          <span class="nav__toggle-bar" aria-hidden="true"></span>
+        </button>
+        
+        <ul class="nav__menu" id="navMenu" role="menubar">
+          <li class="nav__item" role="none"><a href="index.html" class="nav__link nav__link--active" role="menuitem">Home</a></li>
+          <li class="nav__item" role="none"><a href="about.html" class="nav__link" role="menuitem">About</a></li>
+          <li class="nav__item" role="none"><a href="services.html" class="nav__link" role="menuitem">Services</a></li>
+          <li class="nav__item" role="none"><a href="portfolio.html" class="nav__link" role="menuitem">Portfolio</a></li>
+          <li class="nav__item" role="none"><a href="pricing.html" class="nav__link" role="menuitem">Pricing</a></li>
+          <li class="nav__item" role="none"><a href="contact.html" class="nav__link" role="menuitem">Contact</a></li>
+        </ul>
+        
+        <div class="nav__actions">
+          <button class="nav__theme-toggle" id="themeToggle" aria-label="Toggle dark mode" aria-pressed="true">
+            <svg class="nav__theme-icon nav__theme-icon--sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="5"/>
+              <path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+            </svg>
+            <svg class="nav__theme-icon nav__theme-icon--moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+          </button>
+          <a href="contact.html" class="btn btn--primary btn--sm">Get Started</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="hero" aria-label="Hero">
+      <div class="hero__particles" id="particles" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--1" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--2" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--3" aria-hidden="true"></div>
+      
+      <div class="hero__container">
+        <div class="hero__content">
+          <div class="hero__badge" data-reveal="up">
+            <span class="hero__badge-dot" aria-hidden="true"></span>
+            <span>AI-Powered Web Development</span>
+          </div>
+          <h1 class="hero__title" data-reveal="up" data-reveal-delay="100">
+            We Build <span class="hero__gradient-text">Intelligent</span> Websites That Convert
+          </h1>
+          <p class="hero__subtitle" data-reveal="up" data-reveal-delay="200">
+            NovaWeb AI combines cutting-edge artificial intelligence with world-class design to create websites that don't just look beautiful — they deliver measurable business results.
+          </p>
+          <div class="hero__cta" data-reveal="up" data-reveal-delay="300">
+            <a href="contact.html" class="btn btn--primary btn--lg btn--ripple">Start Your Project</a>
+            <a href="portfolio.html" class="btn btn--ghost btn--lg">View Our Work</a>
+          </div>
+          <div class="hero__stats" data-reveal="up" data-reveal-delay="400">
+            <div class="hero__stat">
+              <span class="hero__stat-number" data-count="150">0</span><span class="hero__stat-suffix">+</span>
+              <span class="hero__stat-label">Projects Delivered</span>
+            </div>
+            <div class="hero__stat-divider" aria-hidden="true"></div>
+            <div class="hero__stat">
+              <span class="hero__stat-number" data-count="98">0</span><span class="hero__stat-suffix">%</span>
+              <span class="hero__stat-label">Client Satisfaction</span>
+            </div>
+            <div class="hero__stat-divider" aria-hidden="true"></div>
+            <div class="hero__stat">
+              <span class="hero__stat-number" data-count="3">0</span><span class="hero__stat-suffix">x</span>
+              <span class="hero__stat-label">Average ROI</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="hero__visual" data-reveal="scale" data-reveal-delay="200">
+          <div class="hero__card hero__card--main">
+            <div class="hero__card-header">
+              <div class="hero__card-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="hero__card-title">novaweb-ai.com</span>
+            </div>
+            <div class="hero__card-body">
+              <div class="hero__card-sidebar">
+                <div class="hero__card-avatar" aria-hidden="true"></div>
+                <div class="hero__card-lines" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+              <div class="hero__card-content">
+                <div class="hero__card-hero" aria-hidden="true"></div>
+                <div class="hero__card-grid" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="hero__card hero__card--float hero__card--analytics">
+            <div class="hero__card-float-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 20V10M12 20V4M6 20v-6"/>
+              </svg>
+            </div>
+            <div class="hero__card-float-content">
+              <span class="hero__card-float-label">Conversion Rate</span>
+              <span class="hero__card-float-value">+247%</span>
+            </div>
+          </div>
+          <div class="hero__card hero__card--float hero__card--speed">
+            <div class="hero__card-float-icon hero__card-float-icon--purple" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+            </div>
+            <div class="hero__card-float-content">
+              <span class="hero__card-float-label">Page Speed</span>
+              <span class="hero__card-float-value">98/100</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero__scroll" aria-hidden="true">
+        <div class="hero__scroll-mouse">
+          <div class="hero__scroll-wheel"></div>
+        </div>
+        <span>Scroll to explore</span>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features" aria-label="Features">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <span class="section-header__eyebrow">Why Choose AI</span>
+          <h2 class="section-header__title">Built for the Future of Web</h2>
+          <p class="section-header__desc">We leverage artificial intelligence at every step to deliver faster, smarter, and more effective digital experiences.</p>
+        </div>
+        
+        <div class="features__grid">
+          <article class="feature-card" data-reveal="up" data-reveal-delay="0">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">AI-First Architecture</h3>
+            <p class="feature-card__desc">Every project starts with AI analysis of your market, competitors, and user behavior to inform strategic design decisions.</p>
+          </article>
+          
+          <article class="feature-card" data-reveal="up" data-reveal-delay="100">
+            <div class="feature-card__icon feature-card__icon--purple" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Lightning Performance</h3>
+            <p class="feature-card__desc">AI-optimized code generation ensures sub-second load times, perfect Lighthouse scores, and seamless user experiences.</p>
+          </article>
+          
+          <article class="feature-card" data-reveal="up" data-reveal-delay="200">
+            <div class="feature-card__icon feature-card__icon--teal" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Enterprise Security</h3>
+            <p class="feature-card__desc">Built-in security scanning, automated vulnerability detection, and compliance-ready infrastructure from day one.</p>
+          </article>
+          
+          <article class="feature-card" data-reveal="up" data-reveal-delay="0">
+            <div class="feature-card__icon feature-card__icon--orange" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                <line x1="12" y1="22.08" x2="12" y2="12"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Conversion Optimized</h3>
+            <p class="feature-card__desc">AI-driven A/B testing frameworks and behavioral analytics built into every page to maximize your conversion rates.</p>
+          </article>
+          
+          <article class="feature-card" data-reveal="up" data-reveal-delay="100">
+            <div class="feature-card__icon feature-card__icon--pink" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Responsive by Design</h3>
+            <p class="feature-card__desc">Fluid layouts that adapt beautifully across all devices, tested on 50+ screen sizes using AI-powered visual regression.</p>
+          </article>
+          
+          <article class="feature-card" data-reveal="up" data-reveal-delay="200">
+            <div class="feature-card__icon feature-card__icon--green" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Dedicated Support</h3>
+            <p class="feature-card__desc">White-glove onboarding, 24/7 AI-assisted support, and a dedicated success manager for every enterprise client.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-preview" id="services" aria-label="Services preview">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <span class="section-header__eyebrow">Our Services</span>
+          <h2 class="section-header__title">Everything You Need to Win Online</h2>
+          <p class="section-header__desc">From concept to launch and beyond, we provide end-to-end digital solutions powered by the latest AI technology.</p>
+        </div>
+        
+        <div class="services-preview__grid">
+          <article class="service-card service-card--featured" data-reveal="up" data-reveal-delay="0">
+            <div class="service-card__bg" aria-hidden="true"></div>
+            <div class="service-card__content">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">AI Website Development</h3>
+              <p class="service-card__desc">Custom-built websites using AI-generated code, optimized for performance, SEO, and conversion from the ground up.</p>
+              <a href="services.html#ai-development" class="service-card__link">Learn more <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          
+          <article class="service-card" data-reveal="up" data-reveal-delay="100">
+            <div class="service-card__content">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">E-Commerce Solutions</h3>
+              <p class="service-card__desc">High-converting online stores with AI-powered product recommendations, inventory management, and checkout optimization.</p>
+              <a href="services.html#ecommerce" class="service-card__link">Learn more <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          
+          <article class="service-card" data-reveal="up" data-reveal-delay="200">
+            <div class="service-card__content">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                  <path d="M2 2l7.586 7.586"/>
+                  <circle cx="11" cy="11" r="2"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">UI/UX Design</h3>
+              <p class="service-card__desc">Human-centered design enhanced by AI user research, creating interfaces that delight and convert.</p>
+              <a href="services.html#ui-ux" class="service-card__link">Learn more <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          
+          <article class="service-card" data-reveal="up" data-reveal-delay="0">
+            <div class="service-card__content">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">AI Chatbots</h3>
+              <p class="service-card__desc">Intelligent conversational agents that qualify leads, support customers, and drive sales 24/7.</p>
+              <a href="services.html#chatbots" class="service-card__link">Learn more <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          
+          <article class="service-card" data-reveal="up" data-reveal-delay="100">
+            <div class="service-card__content">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">SEO & Growth</h3>
+              <p class="service-card__desc">AI-driven SEO strategies that adapt to algorithm changes and consistently drive qualified organic traffic.</p>
+              <a href="services.html#seo" class="service-card__link">Learn more <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          
+          <article class="service-card" data-reveal="up" data-reveal-delay="200">
+            <div class="service-card__content">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 2a10 10 0 1 0 10 10H12V2z"/>
+                  <path d="M12 2a10 10 0 0 1 10 10"/>
+                  <path d="M12 12L2.5 12"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Automation</h3>
+              <p class="service-card__desc">Streamline your operations with intelligent workflows, from lead nurturing to customer onboarding and beyond.</p>
+              <a href="services.html#automation" class="service-card__link">Learn more <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+        
+        <div class="services-preview__cta" data-reveal="up">
+          <a href="services.html" class="btn btn--secondary btn--lg">View All Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="process" id="process" aria-label="How it works">
+      <div class="process__bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <span class="section-header__eyebrow">Our Process</span>
+          <h2 class="section-header__title">How We Build Your Success</h2>
+          <p class="section-header__desc">A battle-tested, AI-enhanced process that delivers exceptional results on time, every time.</p>
+        </div>
+        
+        <div class="process__steps">
+          <div class="process__step" data-reveal="left" data-reveal-delay="0">
+            <div class="process__step-number" aria-hidden="true">01</div>
+            <div class="process__step-content">
+              <div class="process__step-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                </svg>
+              </div>
+              <h3 class="process__step-title">Discovery & Strategy</h3>
+              <p class="process__step-desc">We use AI market analysis and competitor research to build a data-driven strategy tailored to your goals and audience.</p>
+            </div>
+          </div>
+          
+          <div class="process__connector" aria-hidden="true"></div>
+          
+          <div class="process__step" data-reveal="left" data-reveal-delay="150">
+            <div class="process__step-number" aria-hidden="true">02</div>
+            <div class="process__step-content">
+              <div class="process__step-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                  <path d="M2 2l7.586 7.586"/>
+                  <circle cx="11" cy="11" r="2"/>
+                </svg>
+              </div>
+              <h3 class="process__step-title">Design & Prototyping</h3>
+              <p class="process__step-desc">Rapid AI-assisted wireframing and high-fidelity design, with interactive prototypes you can test immediately.</p>
+            </div>
+          </div>
+          
+          <div class="process__connector" aria-hidden="true"></div>
+          
+          <div class="process__step" data-reveal="left" data-reveal-delay="300">
+            <div class="process__step-number" aria-hidden="true">03</div>
+            <div class="process__step-content">
+              <div class="process__step-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
+                </svg>
+              </div>
+              <h3 class="process__step-title">AI-Powered Development</h3>
+              <p class="process__step-desc">Clean, optimized code generated and refined by AI, with human oversight ensuring quality and best practices.</p>
+            </div>
+          </div>
+          
+          <div class="process__connector" aria-hidden="true"></div>
+          
+          <div class="process__step" data-reveal="left" data-reveal-delay="450">
+            <div class="process__step-number" aria-hidden="true">04</div>
+            <div class="process__step-content">
+              <div class="process__step-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+              </div>
+              <h3 class="process__step-title">Launch & Optimize</h3>
+              <p class="process__step-desc">Seamless deployment with continuous AI monitoring, A/B testing, and iterative improvements post-launch.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Preview -->
+    <section class="portfolio-preview" id="portfolio" aria-label="Portfolio preview">
+      <div class="container">
+        <div class="section-header section-header--row" data-reveal="up">
+          <div>
+            <span class="section-header__eyebrow">Our Work</span>
+            <h2 class="section-header__title">Projects That Drive Results</h2>
+          </div>
+          <a href="portfolio.html" class="btn btn--ghost btn--sm section-header__cta">View All Projects</a>
+        </div>
+        
+        <div class="portfolio-preview__grid">
+          <article class="portfolio-card portfolio-card--large" data-reveal="up" data-reveal-delay="0">
+            <div class="portfolio-card__image">
+              <div class="portfolio-card__placeholder portfolio-card__placeholder--fintech" role="img" aria-label="FinTech Dashboard Project - Placeholder Image">
+                <span class="portfolio-card__placeholder-text">[FinTech Dashboard]</span>
+              </div>
+              <div class="portfolio-card__overlay">
+                <span class="portfolio-card__tag">E-Commerce</span>
+                <h3 class="portfolio-card__title">LuxeMarket</h3>
+                <p class="portfolio-card__desc">Luxury fashion marketplace with AI styling assistant</p>
+                <a href="portfolio.html#luxemarket" class="portfolio-card__link">View Case Study <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+          
+          <article class="portfolio-card" data-reveal="up" data-reveal-delay="100">
+            <div class="portfolio-card__image">
+              <div class="portfolio-card__placeholder portfolio-card__placeholder--health" role="img" aria-label="HealthTech Platform Project - Placeholder Image">
+                <span class="portfolio-card__placeholder-text">[Health Platform]</span>
+              </div>
+              <div class="portfolio-card__overlay">
+                <span class="portfolio-card__tag">SaaS</span>
+                <h3 class="portfolio-card__title">MediConnect</h3>
+                <p class="portfolio-card__desc">Telehealth platform serving 50K+ patients</p>
+                <a href="portfolio.html#mediconnect" class="portfolio-card__link">View Case Study <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+          
+          <article class="portfolio-card" data-reveal="up" data-reveal-delay="200">
+            <div class="portfolio-card__image">
+              <div class="portfolio-card__placeholder portfolio-card__placeholder--realestate" role="img" aria-label="Real Estate Platform Project - Placeholder Image">
+                <span class="portfolio-card__placeholder-text">[Real Estate]</span>
+              </div>
+              <div class="portfolio-card__overlay">
+                <span class="portfolio-card__tag">Real Estate</span>
+                <h3 class="portfolio-card__title">PropertyVault</h3>
+                <p class="portfolio-card__desc">AI-powered property valuation platform</p>
+                <a href="portfolio.html#propertyvault" class="portfolio-card__link">View Case Study <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us" id="why-us" aria-label="Why choose us">
+      <div class="container">
+        <div class="why-us__grid">
+          <div class="why-us__content" data-reveal="right">
+            <span class="section-header__eyebrow">Why NovaWeb AI</span>
+            <h2 class="why-us__title">We Don't Just Build Websites. We Build <span class="text-gradient">Business Growth.</span></h2>
+            <p class="why-us__desc">In a sea of generic web agencies, we stand apart by combining deep technical expertise with cutting-edge AI to deliver measurable business outcomes.</p>
+            
+            <ul class="why-us__list">
+              <li class="why-us__item">
+                <span class="why-us__check" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12"/>
+                  </svg>
+                </span>
+                <span>Average 3x ROI within 6 months</span>
+              </li>
+              <li class="why-us__item">
+                <span class="why-us__check" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12"/>
+                  </svg>
+                </span>
+                <span>98% client satisfaction rate</span>
+              </li>
+              <li class="why-us__item">
+                <span class="why-us__check" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12"/>
+                  </svg>
+                </span>
+                <span>Sub-2-second load times guaranteed</span>
+              </li>
+              <li class="why-us__item">
+                <span class="why-us__check" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12"/>
+                  </svg>
+                </span>
+                <span>Dedicated AI success manager</span>
+              </li>
+              <li class="why-us__item">
+                <span class="why-us__check" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12"/>
+                  </svg>
+                </span>
+                <span>Transparent pricing, no hidden fees</span>
+              </li>
+            </ul>
+            
+            <a href="about.html" class="btn btn--primary btn--lg">Learn Our Story</a>
+          </div>
+          
+          <div class="why-us__visual" data-reveal="left">
+            <div class="why-us__card why-us__card--main">
+              <div class="why-us__card-header">
+                <span>Performance Metrics</span>
+                <span class="why-us__card-live" aria-hidden="true">● Live</span>
+              </div>
+              <div class="why-us__card-chart" aria-hidden="true">
+                <div class="why-us__card-bars">
+                  <div class="why-us__card-bar" style="--h: 40%"></div>
+                  <div class="why-us__card-bar" style="--h: 65%"></div>
+                  <div class="why-us__card-bar" style="--h: 45%"></div>
+                  <div class="why-us__card-bar" style="--h: 80%"></div>
+                  <div class="why-us__card-bar" style="--h: 55%"></div>
+                  <div class="why-us__card-bar" style="--h: 90%"></div>
+                  <div class="why-us__card-bar" style="--h: 70%"></div>
+                </div>
+              </div>
+              <div class="why-us__card-metrics">
+                <div class="why-us__card-metric">
+                  <span class="why-us__card-metric-label">Conversion</span>
+                  <span class="why-us__card-metric-value">+312%</span>
+                </div>
+                <div class="why-us__card-metric">
+                  <span class="why-us__card-metric-label">Bounce Rate</span>
+                  <span class="why-us__card-metric-value">-48%</span>
+                </div>
+                <div class="why-us__card-metric">
+                  <span class="why-us__card-metric-label">Load Time</span>
+                  <span class="why-us__card-metric-value">0.8s</span>
+                </div>
+              </div>
+            </div>
+            <div class="why-us__card why-us__card--float">
+              <div class="why-us__card-float-header">
+                <span>AI Optimization</span>
+                <span class="why-us__card-status" aria-hidden="true">Active</span>
+              </div>
+              <div class="why-us__card-progress" aria-hidden="true">
+                <div class="why-us__card-progress-bar" style="--w: 94%"></div>
+              </div>
+              <span class="why-us__card-progress-label">Core Web Vitals: 94/100</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats" id="stats" aria-label="Statistics">
+      <div class="stats__bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="stats__grid">
+          <div class="stat-item" data-reveal="up" data-reveal-delay="0">
+            <span class="stat-item__number" data-count="150">0</span><span class="stat-item__suffix">+</span>
+            <span class="stat-item__label">Projects Delivered</span>
+          </div>
+          <div class="stat-item" data-reveal="up" data-reveal-delay="100">
+            <span class="stat-item__number" data-count="50">0</span><span class="stat-item__suffix">+</span>
+            <span class="stat-item__label">Happy Clients</span>
+          </div>
+          <div class="stat-item" data-reveal="up" data-reveal-delay="200">
+            <span class="stat-item__number" data-count="12">0</span><span class="stat-item__suffix"></span>
+            <span class="stat-item__label">Countries Served</span>
+          </div>
+          <div class="stat-item" data-reveal="up" data-reveal-delay="300">
+            <span class="stat-item__number" data-count="5">0</span><span class="stat-item__suffix">★</span>
+            <span class="stat-item__label">Average Rating</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials" aria-label="Testimonials">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <span class="section-header__eyebrow">Testimonials</span>
+          <h2 class="section-header__title">Loved by Founders & Teams</h2>
+          <p class="section-header__desc">Don't just take our word for it. Here's what our clients say about working with NovaWeb AI.</p>
+        </div>
+        
+        <div class="testimonials__slider" id="testimonialsSlider" role="region" aria-label="Testimonials carousel">
+          <div class="testimonials__track" id="testimonialsTrack">
+            <article class="testimonial-card" data-index="0">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                <p>"NovaWeb AI transformed our online presence completely. Our conversion rate jumped 340% in just three months, and the AI chatbot handles 80% of our customer inquiries automatically."</p>
+              </blockquote>
+              <footer class="testimonial-card__footer">
+                <div class="testimonial-card__avatar" aria-hidden="true">
+                  <span>SK</span>
+                </div>
+                <div class="testimonial-card__info">
+                  <cite class="testimonial-card__name">Sarah Kim</cite>
+                  <span class="testimonial-card__role">CEO, LuxeMarket</span>
+                </div>
+              </footer>
+            </article>
+            
+            <article class="testimonial-card" data-index="1">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                <p>"The team at NovaWeb AI doesn't just build websites — they build revenue engines. Our SaaS platform's sign-up rate increased by 215% after the redesign."</p>
+              </blockquote>
+              <footer class="testimonial-card__footer">
+                <div class="testimonial-card__avatar testimonial-card__avatar--purple" aria-hidden="true">
+                  <span>MR</span>
+                </div>
+                <div class="testimonial-card__info">
+                  <cite class="testimonial-card__name">Marcus Rivera</cite>
+                  <span class="testimonial-card__role">CTO, CloudSync</span>
+                </div>
+              </footer>
+            </article>
+            
+            <article class="testimonial-card" data-index="2">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                <p>"Working with NovaWeb AI was a game-changer. They delivered our healthcare platform in 6 weeks — what other agencies quoted 4 months for. The AI automation saved us $200K annually."</p>
+              </blockquote>
+              <footer class="testimonial-card__footer">
+                <div class="testimonial-card__avatar testimonial-card__avatar--teal" aria-hidden="true">
+                  <span>EC</span>
+                </div>
+                <div class="testimonial-card__info">
+                  <cite class="testimonial-card__name">Dr. Emily Chen</cite>
+                  <span class="testimonial-card__role">Director, MediConnect</span>
+                </div>
+              </footer>
+            </article>
+            
+            <article class="testimonial-card" data-index="3">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                <p>"The SEO results speak for themselves. We went from page 3 to position #1 for our top 10 keywords in under 4 months. NovaWeb AI's AI-driven approach is the real deal."</p>
+              </blockquote>
+              <footer class="testimonial-card__footer">
+                <div class="testimonial-card__avatar testimonial-card__avatar--orange" aria-hidden="true">
+                  <span>JT</span>
+                </div>
+                <div class="testimonial-card__info">
+                  <cite class="testimonial-card__name">James Thompson</cite>
+                  <span class="testimonial-card__role">Marketing VP, PropertyVault</span>
+                </div>
+              </footer>
+            </article>
+          </div>
+          
+          <div class="testimonials__controls">
+            <button class="testimonials__btn testimonials__btn--prev" id="testimonialsPrev" aria-label="Previous testimonial">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6"/>
+              </svg>
+            </button>
+            <div class="testimonials__dots" id="testimonialsDots" role="tablist" aria-label="Testimonial navigation">
+              <button class="testimonials__dot testimonials__dot--active" data-index="0" role="tab" aria-label="Testimonial 1" aria-selected="true"></button>
+              <button class="testimonials__dot" data-index="1" role="tab" aria-label="Testimonial 2" aria-selected="false"></button>
+              <button class="testimonials__dot" data-index="2" role="tab" aria-label="Testimonial 3" aria-selected="false"></button>
+              <button class="testimonials__dot" data-index="3" role="tab" aria-label="Testimonial 4" aria-selected="false"></button>
+            </div>
+            <button class="testimonials__btn testimonials__btn--next" id="testimonialsNext" aria-label="Next testimonial">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq" aria-label="Frequently asked questions">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <span class="section-header__eyebrow">FAQ</span>
+          <h2 class="section-header__title">Questions? We've Got Answers</h2>
+          <p class="section-header__desc">Everything you need to know about working with NovaWeb AI. Can't find what you're looking for? <a href="contact.html">Contact us</a>.</p>
+        </div>
+        
+        <div class="faq__grid">
+          <div class="faq__column">
+            <details class="faq__item" data-reveal="up" data-reveal-delay="0">
+              <summary class="faq__question">
+                <span>How does AI improve the web development process?</span>
+                <span class="faq__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="5" x2="12" y2="19"/>
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq__answer">
+                <p>Our AI tools analyze your market, competitors, and user behavior to inform design decisions. During development, AI generates optimized code, runs automated testing, and ensures accessibility compliance. Post-launch, AI monitors performance and suggests continuous improvements based on real user data.</p>
+              </div>
+            </details>
+            
+            <details class="faq__item" data-reveal="up" data-reveal-delay="100">
+              <summary class="faq__question">
+                <span>What is your typical project timeline?</span>
+                <span class="faq__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="5" x2="12" y2="19"/>
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq__answer">
+                <p>Most projects launch within 4-8 weeks, depending on complexity. Simple landing pages can be ready in 2 weeks, while complex e-commerce or SaaS platforms typically take 6-10 weeks. Our AI-accelerated workflow cuts traditional timelines by 40-60%.</p>
+              </div>
+            </details>
+            
+            <details class="faq__item" data-reveal="up" data-reveal-delay="200">
+              <summary class="faq__question">
+                <span>Do you offer ongoing maintenance and support?</span>
+                <span class="faq__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="5" x2="12" y2="19"/>
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq__answer">
+                <p>Absolutely. We offer tiered maintenance plans including security updates, performance monitoring, content updates, and AI-driven optimization. All plans include 24/7 uptime monitoring and monthly performance reports.</p>
+              </div>
+            </details>
+          </div>
+          
+          <div class="faq__column">
+            <details class="faq__item" data-reveal="up" data-reveal-delay="0">
+              <summary class="faq__question">
+                <span>What technologies do you use?</span>
+                <span class="faq__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="5" x2="12" y2="19"/>
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq__answer">
+                <p>We use modern, future-proof technologies including Next.js, React, Vue, Node.js, Python, and various headless CMS platforms. Our AI stack includes custom models for code generation, content optimization, and user behavior analysis. We choose the right tech for your specific needs.</p>
+              </div>
+            </details>
+            
+            <details class="faq__item" data-reveal="up" data-reveal-delay="100">
+              <summary class="faq__question">
+                <span>How do you handle SEO?</span>
+                <span class="faq__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="5" x2="12" y2="19"/>
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq__answer">
+                <p>SEO is baked into every project from day one. We implement technical SEO best practices, AI-optimized content strategies, structured data, and Core Web Vitals optimization. Our AI continuously monitors ranking factors and adapts your strategy to algorithm changes.</p>
+              </div>
+            </details>
+            
+            <details class="faq__item" data-reveal="up" data-reveal-delay="200">
+              <summary class="faq__question">
+                <span>What is your pricing model?</span>
+                <span class="faq__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="5" x2="12" y2="19"/>
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq__answer">
+                <p>We offer transparent, project-based pricing with no hidden fees. After our free discovery call, you'll receive a detailed proposal with fixed pricing. We also offer retainer packages for ongoing work. See our <a href="pricing.html">pricing page</a> for package details.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="cta" aria-label="Call to action">
+      <div class="cta__bg" aria-hidden="true"></div>
+      <div class="cta__blob cta__blob--1" aria-hidden="true"></div>
+      <div class="cta__blob cta__blob--2" aria-hidden="true"></div>
+      <div class="container">
+        <div class="cta__content" data-reveal="up">
+          <h2 class="cta__title">Ready to Build Something <span class="text-gradient">Extraordinary?</span></h2>
+          <p class="cta__desc">Join 150+ companies that trust NovaWeb AI to power their digital presence. Your project deserves the best — let's make it happen.</p>
+          <div class="cta__buttons">
+            <a href="contact.html" class="btn btn--light btn--lg btn--ripple">Start Your Project</a>
+            <a href="pricing.html" class="btn btn--ghost-light btn--lg">View Pricing</a>
+          </div>
+          <p class="cta__guarantee">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+            Free 30-minute strategy call. No commitment required.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" id="newsletter" aria-label="Newsletter">
+      <div class="container">
+        <div class="newsletter__card" data-reveal="up">
+          <div class="newsletter__content">
+            <h3 class="newsletter__title">Stay Ahead of the Curve</h3>
+            <p class="newsletter__desc">Get weekly insights on AI web development, design trends, and growth strategies. No spam, ever.</p>
+          </div>
+          <form class="newsletter__form" id="newsletterForm" action="#" method="post" novalidate>
+            <label for="newsletterEmail" class="sr-only">Email address</label>
+            <input type="email" id="newsletterEmail" name="email" class="newsletter__input" placeholder="Enter your email" required autocomplete="email" aria-describedby="newsletterError">
+            <button type="submit" class="btn btn--primary newsletter__btn">Subscribe</button>
+            <span id="newsletterError" class="newsletter__error" role="alert" aria-live="polite"></span>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__main">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a href="index.html" class="footer__logo" aria-label="NovaWeb AI Home">
+              <svg width="32" height="32" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path
